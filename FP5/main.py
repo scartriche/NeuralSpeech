@@ -5423,7 +5423,7 @@ x_train = x_train / np.max(x_train)
 x_test = x_test / np.max(x_test)
 
 
-num_classes = 10
+num_classes = 2
 y_train = tf.keras.utils.to_categorical(y_train, num_classes)
 y_test = tf.keras.utils.to_categorical(y_test, num_classes)
 

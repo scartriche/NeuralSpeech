@@ -45,7 +45,7 @@ The hardware setup is based on the provided electronic design files created with
 * **Audio Input:** MAX9814 Microphone Amplifier module (Connected to **Analog Pin A7**).
 * **Output:** Red LED and Blue LED (connected to digital pins).
 
-*Refer to the `hardware/` folder for the full KiCad schematic (`Archi-Matérielle.kicad_sch`) and the Fritzing wiring diagram (`Archi-Matérielle_bb.jpg`).*
+*Refer to the hardware part of the report for the full KiCad schematic and the Fritzing wiring diagram.*
 
 ---
 
@@ -81,8 +81,11 @@ The project code is organized into folders corresponding to the development step
 ```
 .
 ├── FP1/                             # Initial step: Timer, ADC, DAC setup (low-level acquisition)
+│   └── FP1.ino
 ├── FP2/                             # Step 2: Integration of the FIR Filter (DSP)
+│   └── FP2.ino
 ├── FP3/                             # Step 3: Implementation of down-sampling and timed capture (1 second)
+│   └── FP3.ino
 ├── FP4/                             # Final embedded code: MFCC extraction + weights_arduino.h (Inference)
 │   └── FP4.ino
 ├── FP5/                             # Python Code for Training
